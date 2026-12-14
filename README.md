@@ -1,4 +1,10 @@
-## Hello! 👋 
+## Hello, I'm Thomas 👋 
+
+I like to create things. And I really like computers. Combine both and you get github.com/tjblackheart, where you find at least some of these things. I'm the author of [kumite.dev](https://kumite.dev) and [kumitehq/engine](kumitehq/engine), which is my main project right now. If you're interested, check it out, it's fun!
+
+Oh and by the way: I'm available for hire and always interested in new job opportunities.
+
+Thanks for stopping by!
 
 <!--
 **tjblackheart/tjblackheart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
