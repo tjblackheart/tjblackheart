@@ -1,6 +1,6 @@
 ## Hello, I'm Thomas 👋 
 
-I like to create things. And I really like computers. Combine both and you get github.com/tjblackheart, where you find at least some of these things. I'm the author of [kumite.dev](https://kumite.dev), which is my main project right now. The engine of it is free for all: [kumitehq/engine](https://github.com/kumitehq/engine). If you're interested, check it out, it's fun!
+I like to create things. And I really like computers. Combine both and you get github.com/tjblackheart, where you find at least some of these things. I'm author and master chief of [kumite.dev](https://kumite.dev), which is my main project right now. The engine is free for all: [kumitehq/engine](https://github.com/kumitehq/engine). Check it out, it's fun!
 
 Oh and by the way: I'm available for hire and always interested in new job opportunities.
 
